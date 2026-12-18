@@ -38,12 +38,15 @@ class _GroceryFormState extends State<GroceryForm> {
   GroceryCategory itemCategory = GroceryCategory.fruit;
 
   // TODO Task 2.3 : add a getter isFormValid
-  bool get isFormValid => isValueValid && isquantityEnough && itemCategory != null;
+  bool get isFormValid => isValueValid && isquantityEnough;
 
   void onCreate() {
     // TODO Task 2.4 :
     //  1 - Create a grocery with the name, quantity and category
     //  2 - Send it back to the GroceryScreen and close the form
+    Grocery newGrocery = Grocery(name: itenName, quantity: quantity!, category: itemCategory);
+
+    Navigator.pop<Grocery>(context, newGrocery);
   }
 
   void onCancel() {
@@ -127,7 +130,9 @@ class _GroceryFormState extends State<GroceryForm> {
               ElevatedButton(onPressed: onCancel, child: Text("Cancel")),
               SizedBox(width: 10),
               // TODO Task 2.3 : disable this button when the form is invalid
-              ElevatedButton(onPressed: onCreate, child: Text("Create")),
+              ElevatedButton(
+              onPressed: isFormValid ? onCreate : null,
+              child: Text("Create")),
             ],
           ),
         ],

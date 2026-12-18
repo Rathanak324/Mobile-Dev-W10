@@ -1,3 +1,6 @@
-2026/12/16-20:00:55.212 6614 Reusing MANIFEST C:\Users\Lenovo\AppData\Local\Temp\flutter_tools.9d2aae51\flutter_tools_chrome_device.85f4830f\Default\shared_proto_db/MANIFEST-000001
-2026/12/16-20:00:55.212 6614 Recovering log #3
-2026/12/16-20:00:55.213 6614 Reusing old log C:\Users\Lenovo\AppData\Local\Temp\flutter_tools.9d2aae51\flutter_tools_chrome_device.85f4830f\Default\shared_proto_db/000003.log 
+2026/12/17-19:27:25.150 8fc Reusing MANIFEST C:\Users\Lenovo\AppData\Local\Temp\flutter_tools.a9fd3f25\flutter_tools_chrome_device.5f748470\Default\shared_proto_db/MANIFEST-000001
+2026/12/17-19:27:25.151 8fc Recovering log #3
+2026/12/17-19:27:25.152 8fc Reusing old log C:\Users\Lenovo\AppData\Local\Temp\flutter_tools.a9fd3f25\flutter_tools_chrome_device.5f748470\Default\shared_proto_db/000003.log 
+2026/12/17-19:27:41.301 1bcc Level-0 table #5: started
+2026/12/17-19:27:41.307 1bcc Level-0 table #5: 138221 bytes OK
+2026/12/17-19:27:41.309 1bcc Delete type=0 #3
